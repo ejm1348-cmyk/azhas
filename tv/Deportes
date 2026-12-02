@@ -1,1 +1,62 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Canal+ Sport" tvg-name="PL: CANAL+ SPORT" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/876
+#EXTINF:-1 tvg-id="Canal+ Sport 2" tvg-name="PL: CANAL+ SPORT 2" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_2.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/877
+#EXTINF:-1 tvg-id="Canal+ Sport 3" tvg-name="PL: CANAL+ SPORT 3" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_3.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/878
+#EXTINF:-1 tvg-id="Canal+ Sport 4" tvg-name="PL: CANAL+ SPORT 4" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_4.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT 4
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/879
+#EXTINF:-1 tvg-id="Canal+ Sport 5" tvg-name="PL: CANAL+ SPORT 5" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_5.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT 5
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/889
+#EXTINF:-1 tvg-id="Eleven Sports 1" tvg-name="PL: ELEVEN SPORTS 1" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_1.png" group-title="PL | SPORT VIP",PL: ELEVEN SPORTS 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/880
+#EXTINF:-1 tvg-id="Eleven Sports 2" tvg-name="PL: ELEVEN SPORTS 2" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_2.png" group-title="PL | SPORT VIP",PL: ELEVEN SPORTS 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/881
+#EXTINF:-1 tvg-id="Eleven Sports 3" tvg-name="PL: ELEVEN SPORTS 3" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_3.png" group-title="PL | SPORT VIP",PL: ELEVEN SPORTS 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/882
+#EXTINF:-1 tvg-id="Eleven Sports 4" tvg-name="PL: ELEVEN SPORTS 4" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_4.png" group-title="PL | SPORT VIP",PL: ELEVEN SPORTS 4
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/883
+#EXTINF:-1 tvg-id="Polsat Sport" tvg-name="PL: POLSAT SPORT 1" tvg-logo="https://docdog.top/logo/countries/poland/polsatsport.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/34309
+#EXTINF:-1 tvg-id="Polsat Sport Extra" tvg-name="PL: POLSAT SPORT 2" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportextra.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/886
+#EXTINF:-1 tvg-id="Polsat Sport News" tvg-name="PL: POLSAT SPORT 3" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportnews.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/887
+#EXTINF:-1 tvg-id="Polsat Sport Fight" tvg-name="PL: POLSAT SPORT FIGHT" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportfight.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT FIGHT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/888
+#EXTINF:-1 tvg-id="Polsat Sport Premium 1" tvg-name="PL: POLSAT SPORT PREMIUM 1" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportpremium1.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT PREMIUM 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/870
+#EXTINF:-1 tvg-id="Polsat Sport Premium 2" tvg-name="PL: POLSAT SPORT PREMIUM 2" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportpremium2.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT PREMIUM 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/871
+#EXTINF:-1 tvg-id="Polsat Sport Premium 3" tvg-name="PL: POLSAT SPORT EXTRA 3" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_3.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT EXTRA 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/872
+#EXTINF:-1 tvg-id="Polsat Sport Premium 4" tvg-name="PL: POLSAT SPORT EXTRA 4" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_4.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT EXTRA 4
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/873
+#EXTINF:-1 tvg-id="Polsat Sport Premium 5" tvg-name="PL: POLSAT SPORT EXTRA 1" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_1.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT EXTRA 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/874
+#EXTINF:-1 tvg-id="Polsat Sport Premium 6" tvg-name="PL: POLSAT SPORT PEXTRA 2" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_2.png" group-title="PL | SPORT VIP",PL: POLSAT SPORT PEXTRA 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/875
+#EXTINF:-1 tvg-id="Eurosport" tvg-name="PL: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/poland/eurosport1.png" group-title="PL | SPORT VIP",PL: EUROSPORT 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/884
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="PL: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/poland/eurosport2.png" group-title="PL | SPORT VIP",PL: EUROSPORT 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/885
+#EXTINF:-1 tvg-id="FightBox" tvg-name="PL: FIGHTBOX" tvg-logo="https://docdog.top/logo/countries/poland/fightbox.png" group-title="PL | SPORT VIP",PL: FIGHTBOX
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/942
+#EXTINF:-1 tvg-id="Golf Channel" tvg-name="PL: GOLF ZONE" tvg-logo="https://docdog.top/logo/countries/poland/golfchannel.png" group-title="PL | SPORT VIP",PL: GOLF ZONE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/953
+#EXTINF:-1 tvg-id="Motowizja" tvg-name="PL: MOTOWIZJA" tvg-logo="https://docdog.top/logo/countries/poland/motowizja.png" group-title="PL | SPORT VIP",PL: MOTOWIZJA
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/967
+#EXTINF:-1 tvg-id="Extreme Sports Channel" tvg-name="PL: EXTREME SPORTS" tvg-logo="https://docdog.top/logo/countries/poland/EXTREME_SPORTS_HD.png" group-title="PL | SPORT VIP",PL: EXTREME SPORTS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/128952
+#EXTINF:-1 tvg-id="" tvg-name="PL: CANAL+ 360" tvg-logo="https://docdog.top/logo/countries/poland/canal+360.png" group-title="PL | SPORT VIP",PL: CANAL+ 360
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/132374
+#EXTINF:-1 tvg-id="" tvg-name="PL: EUROSPORT 3" tvg-logo="https://docdog.top/logo/countries/pl/EUROSPORT_3.png" group-title="PL | SPORT VIP",PL: EUROSPORT 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/157591
+#EXTINF:-1 tvg-id="" tvg-name="PL: EUROSPORT 4" tvg-logo="https://docdog.top/logo/countries/pl/EUROSPORT_4.png" group-title="PL | SPORT VIP",PL: EUROSPORT 4
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/157592
+#EXTINF:-1 tvg-id="Canal+ Sport 7" tvg-name="PL: CANAL+ SPORT 7" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_7.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT 7
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158702
+#EXTINF:-1 tvg-id="Canal+ Sport 6" tvg-name="PL: CANAL+ SPORT 6" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png" group-title="PL | SPORT VIP",PL: CANAL+ SPORT 6
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158703
 
