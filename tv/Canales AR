@@ -1,220 +1,213 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN PREMIUM" tvg-logo="" group-title="LAME | ARGENTINA VIP",ARG: ESPN PREMIUM
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4828
-#EXTINF:-1 tvg-id="" tvg-name="ARG: Tyc sports Internacional" tvg-logo="https://docdog.top/logo/countries//argentina/tyc-sports-ar.png" group-title="LAME | ARGENTINA VIP",ARG: Tyc sports Internacional
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4821
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TYC SPORTS" tvg-logo="https://docdog.top/logo/countries//argentina/tyc-sports-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TYC SPORTS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4822
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4757
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN 2" tvg-logo="https://docdog.top/logo/countries//argentina/espn-2-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN 2
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4758
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN 3" tvg-logo="https://docdog.top/logo/countries//argentina/espn-3-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN 3
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4759
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN+" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN+
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4760
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TNT SPORTS" tvg-logo="https://docdog.top/logo/countries//argentina/tnt-sports-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TNT SPORTS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4815
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DIRECTV SPORTS 2" tvg-logo="https://docdog.top/logo/countries/argentina/directvsports2.png" group-title="LAME | ARGENTINA VIP",ARG: DIRECTV SPORTS 2
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4750
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DEPORTV FHD" tvg-logo="https://docdog.top/logo/countries/argentina/DEPORTVF.png" group-title="LAME | ARGENTINA VIP",ARG: DEPORTV FHD
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4747
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DIRECTV SPORTS" tvg-logo="https://docdog.top/logo/countries/argentina/directvsports.png" group-title="LAME | ARGENTINA VIP",ARG: DIRECTV SPORTS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4748
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DIRECTV SPORTS +" tvg-logo="https://docdog.top/logo/countries/argentina/DIRECTVSPORTS+.png" group-title="LAME | ARGENTINA VIP",ARG: DIRECTV SPORTS +
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4749
-#EXTINF:-1 tvg-id="" tvg-name="ARG: A&E" tvg-logo="https://docdog.top/logo/countries/argentina/AE.jpg" group-title="LAME | ARGENTINA VIP",ARG: A&E
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4720
-#EXTINF:-1 tvg-id="" tvg-name="ARG: AMC" tvg-logo="https://docdog.top/logo/countries/argentina/amctv.png" group-title="LAME | ARGENTINA VIP",ARG: AMC
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4721
-#EXTINF:-1 tvg-id="" tvg-name="ARG: AMERICA 24" tvg-logo="https://docdog.top/logo/countries/argentina/america24.png" group-title="LAME | ARGENTINA VIP",ARG: AMERICA 24
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4722
-#EXTINF:-1 tvg-id="" tvg-name="ARG: AMERICA TV" tvg-logo="https://docdog.top/logo/countries/argentina/americatv.png" group-title="LAME | ARGENTINA VIP",ARG: AMERICA TV
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4723
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ARGENTINISIMA" tvg-logo="https://docdog.top/logo/countries/argentina/ARGENTINISIMA.png" group-title="LAME | ARGENTINA VIP",ARG: ARGENTINISIMA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4724
-#EXTINF:-1 tvg-id="" tvg-name="ARG: AXN" tvg-logo="https://docdog.top/logo/countries/argentina/axn.png" group-title="LAME | ARGENTINA VIP",ARG: AXN
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4725
-#EXTINF:-1 tvg-id="" tvg-name="ARG: BABY TV" tvg-logo="https://docdog.top/logo/countries/argentina/babytv.png" group-title="LAME | ARGENTINA VIP",ARG: BABY TV
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4726
-#EXTINF:-1 tvg-id="" tvg-name="ARG: BOOMERANG" tvg-logo="https://docdog.top/logo/countries/argentina/boomeranglow.png" group-title="LAME | ARGENTINA VIP",ARG: BOOMERANG
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4727
-#EXTINF:-1 tvg-id="" tvg-name="ARG: C5N" tvg-logo="https://docdog.top/logo/countries//argentina/c5n-ar.png" group-title="LAME | ARGENTINA VIP",ARG: C5N
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4728
-#EXTINF:-1 tvg-id="" tvg-name="ARG: EL TRECE (CANAL 13)" tvg-logo="https://docdog.top/logo/countries/argentina/CANAL.png" group-title="LAME | ARGENTINA VIP",ARG: EL TRECE (CANAL 13)
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4729
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL 21" tvg-logo="https://docdog.top/logo/countries/argentina/CANAL21.png" group-title="LAME | ARGENTINA VIP",ARG: CANAL 21
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4730
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL 26" tvg-logo="https://docdog.top/logo/countries/argentina/CANAL26.png" group-title="LAME | ARGENTINA VIP",ARG: CANAL 26
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4731
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL 26 NOTICIAS" tvg-logo="https://docdog.top/logo/countries//argentina/canal-26-ar.png" group-title="LAME | ARGENTINA VIP",ARG: CANAL 26 NOTICIAS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4732
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL 4" tvg-logo="https://docdog.top/logo/countries//argentina/canal-4-ar.png" group-title="LAME | ARGENTINA VIP",ARG: CANAL 4
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4733
-#EXTINF:-1 tvg-id="" tvg-name="ARG: EL NUEVE (CANAL 9)" tvg-logo="https://docdog.top/logo/countries/argentina/CANAL9.png" group-title="LAME | ARGENTINA VIP",ARG: EL NUEVE (CANAL 9)
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4734
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL 9 SALTA" tvg-logo="https://docdog.top/logo/countries/argentina/CANALSALTA.jpg" group-title="LAME | ARGENTINA VIP",ARG: CANAL 9 SALTA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4735
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL DE LA CIUDAD" tvg-logo="https://docdog.top/logo/countries/argentina/CANALDELACIUDAD.jpg" group-title="LAME | ARGENTINA VIP",ARG: CANAL DE LA CIUDAD
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4736
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CANAL DE LA MUSICA" tvg-logo="https://docdog.top/logo/countries/argentina/CANALDELAMUSICA.jpg" group-title="LAME | ARGENTINA VIP",ARG: CANAL DE LA MUSICA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4737
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CARTOON NETWORK" tvg-logo="https://docdog.top/logo/countries/argentina/cartoonnetworkwest.png" group-title="LAME | ARGENTINA VIP",ARG: CARTOON NETWORK
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4738
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CINEAR" tvg-logo="https://docdog.top/logo/countries//argentina/cine-ar-ar.png" group-title="LAME | ARGENTINA VIP",ARG: CINEAR
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4739
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CINECANAL" tvg-logo="https://docdog.top/logo/countries/argentina/cinecanal.png" group-title="LAME | ARGENTINA VIP",ARG: CINECANAL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4740
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CINEMAX" tvg-logo="https://docdog.top/logo/countries/argentina/cinemax.png" group-title="LAME | ARGENTINA VIP",ARG: CINEMAX
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4741
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CIUDAD MAGAZINE" tvg-logo="https://docdog.top/logo/countries/argentina/ciudadmagazine.png" group-title="LAME | ARGENTINA VIP",ARG: CIUDAD MAGAZINE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4742
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CNN" tvg-logo="https://docdog.top/logo/countries/argentina/cnnespanol.png" group-title="LAME | ARGENTINA VIP",ARG: CNN
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4743
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CNN EN ESPANIOL" tvg-logo="https://docdog.top/logo/countries//argentina/cnn-en-espanol-ar.png" group-title="LAME | ARGENTINA VIP",ARG: CNN EN ESPANIOL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4744
-#EXTINF:-1 tvg-id="" tvg-name="ARG: COMEDY" tvg-logo="https://docdog.top/logo/countries/argentina/KSCOMEDY.jpg" group-title="LAME | ARGENTINA VIP",ARG: COMEDY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4745
-#EXTINF:-1 tvg-id="" tvg-name="ARG: CRONICA" tvg-logo="https://docdog.top/logo/countries/argentina/cronica-hd-ar.png" group-title="LAME | ARGENTINA VIP",ARG: CRONICA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4746
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DISNEY" tvg-logo="https://asiagrandiptv.us/logo/disneychannel.png" group-title="LAME | ARGENTINA VIP",ARG: DISNEY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4751
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DISNEY JUNIOR" tvg-logo="https://asiagrandiptv.us/logo/disneyjunior.png" group-title="LAME | ARGENTINA VIP",ARG: DISNEY JUNIOR
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4752
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DISNEY XD" tvg-logo="https://asiagrandiptv.us/logo/disneyxd.png" group-title="LAME | ARGENTINA VIP",ARG: DISNEY XD
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4753
-#EXTINF:-1 tvg-id="" tvg-name="ARG: DW" tvg-logo="https://docdog.top/logo/countries/argentina/dw.png" group-title="LAME | ARGENTINA VIP",ARG: DW
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4754
-#EXTINF:-1 tvg-id="" tvg-name="ARG: E!" tvg-logo="https://docdog.top/logo/countries/argentina/E!.png" group-title="LAME | ARGENTINA VIP",ARG: E!
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4755
-#EXTINF:-1 tvg-id="" tvg-name="ARG: ENCUENTRO" tvg-logo="https://docdog.top/logo/countries/argentina/encuentro.png" group-title="LAME | ARGENTINA VIP",ARG: ENCUENTRO
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4756
-#EXTINF:-1 tvg-id="" tvg-name="ARG: EUROPA" tvg-logo="https://docdog.top/logo/countries//argentina/europa-europa-ar.png" group-title="LAME | ARGENTINA VIP",ARG: EUROPA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4761
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FILM &AMP; ARTS" tvg-logo="https://docdog.top/logo/countries//argentina/film-and-arts-ar.png" group-title="LAME | ARGENTINA VIP",ARG: FILM &AMP; ARTS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4762
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX NEWS" tvg-logo="https://docdog.top/logo/countries/argentina/foxnews.png" group-title="LAME | ARGENTINA VIP",ARG: FOX NEWS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4763
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 1" tvg-logo="https://asiagrandiptv.us/logo/foxsports.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS 1
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4764
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 2" tvg-logo="https://asiagrandiptv.us/logo/foxsport2.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS 2
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4765
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 3" tvg-logo="https://docdog.top/logo/countries//argentina/fox-sports-3-ar.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS 3
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4766
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS PREMIUM" tvg-logo="https://docdog.top/logo/countries//argentina/fox-sports-premium-ar.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS PREMIUM
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4767
-#EXTINF:-1 tvg-id="" tvg-name="ARG: FX" tvg-logo="https://docdog.top/logo/countries//argentina/fx-ar.png" group-title="LAME | ARGENTINA VIP",ARG: FX
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4768
-#EXTINF:-1 tvg-id="" tvg-name="ARG: GARAGE" tvg-logo="https://docdog.top/logo/countries/argentina/garagetv.png" group-title="LAME | ARGENTINA VIP",ARG: GARAGE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4769
-#EXTINF:-1 tvg-id="" tvg-name="ARG: GLITZ" tvg-logo="https://docdog.top/logo/countries//argentina/glitz-ar.png" group-title="LAME | ARGENTINA VIP",ARG: GLITZ
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4770
-#EXTINF:-1 tvg-id="" tvg-name="ARG: GOLF CHANNEL" tvg-logo="https://docdog.top/logo/countries//argentina/golf-channel-ar.png" group-title="LAME | ARGENTINA VIP",ARG: GOLF CHANNEL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4771
-#EXTINF:-1 tvg-id="" tvg-name="ARG: GOURMET" tvg-logo="https://docdog.top/logo/countries//argentina/el-gourmet-ar.png" group-title="LAME | ARGENTINA VIP",ARG: GOURMET
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4772
-#EXTINF:-1 tvg-id="" tvg-name="ARG: H2" tvg-logo="https://docdog.top/logo/countries/argentina/H2.jpg" group-title="LAME | ARGENTINA VIP",ARG: H2
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4773
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HBO" tvg-logo="https://docdog.top/logo/countries//argentina/hbo-ar.png" group-title="LAME | ARGENTINA VIP",ARG: HBO
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4774
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HBO 2" tvg-logo="https://docdog.top/logo/countries//argentina/hbo-2-ar.png" group-title="LAME | ARGENTINA VIP",ARG: HBO 2
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4775
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HBO FAMILY" tvg-logo="https://docdog.top/logo/countries//argentina/hbo-family-ar.png" group-title="LAME | ARGENTINA VIP",ARG: HBO FAMILY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4776
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HBO SIGNATURE" tvg-logo="https://docdog.top/logo/countries//argentina/hbo-signature-ar.png" group-title="LAME | ARGENTINA VIP",ARG: HBO SIGNATURE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4777
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HISTORY" tvg-logo="https://docdog.top/logo/countries//argentina/history-channel-ar.png" group-title="LAME | ARGENTINA VIP",ARG: HISTORY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4778
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HTV" tvg-logo="https://docdog.top/logo/countries//argentina/htv-ar.png" group-title="LAME | ARGENTINA VIP",ARG: HTV
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4779
-#EXTINF:-1 tvg-id="" tvg-name="ARG: LIFETIME" tvg-logo="https://docdog.top/logo/countries//argentina/lifetime-ar.png" group-title="LAME | ARGENTINA VIP",ARG: LIFETIME
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4780
-#EXTINF:-1 tvg-id="" tvg-name="ARG: LN" tvg-logo="https://docdog.top/logo/countries/argentina/LN.jpg" group-title="LAME | ARGENTINA VIP",ARG: LN
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4781
-#EXTINF:-1 tvg-id="" tvg-name="ARG: MAS CHIC" tvg-logo="https://docdog.top/logo/countries//argentina/mas-chic-ar.png" group-title="LAME | ARGENTINA VIP",ARG: MAS CHIC
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4782
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HBO Mundi" tvg-logo="" group-title="LAME | ARGENTINA VIP",ARG: HBO Mundi
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4783
-#EXTINF:-1 tvg-id="" tvg-name="ARG: HBO XTREME" tvg-logo="" group-title="LAME | ARGENTINA VIP",ARG: HBO XTREME
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4784
-#EXTINF:-1 tvg-id="" tvg-name="ARG: MAX UP" tvg-logo="https://docdog.top/logo/countries/argentina/maxup.png" group-title="LAME | ARGENTINA VIP",ARG: MAX UP
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4785
-#EXTINF:-1 tvg-id="" tvg-name="ARG: METRO" tvg-logo="https://docdog.top/logo/countries//argentina/metro-ar.png" group-title="LAME | ARGENTINA VIP",ARG: METRO
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4786
-#EXTINF:-1 tvg-id="" tvg-name="ARG: MTV" tvg-logo="https://docdog.top/logo/countries//argentina/mtv-ar.png" group-title="LAME | ARGENTINA VIP",ARG: MTV
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4787
-#EXTINF:-1 tvg-id="" tvg-name="ARG: MTV HITS" tvg-logo="https://docdog.top/logo/countries//argentina/mtv-hits-ar.png" group-title="LAME | ARGENTINA VIP",ARG: MTV HITS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4788
-#EXTINF:-1 tvg-id="" tvg-name="ARG: MUCH MUSIC" tvg-logo="https://docdog.top/logo/countries/argentina/muchmusic.png" group-title="LAME | ARGENTINA VIP",ARG: MUCH MUSIC
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4789
-#EXTINF:-1 tvg-id="" tvg-name="ARG: MUSIC TOP" tvg-logo="https://docdog.top/logo/countries/argentina/musictop.png" group-title="LAME | ARGENTINA VIP",ARG: MUSIC TOP
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4790
-#EXTINF:-1 tvg-id="" tvg-name="ARG: NAT GEO" tvg-logo="https://docdog.top/logo/countries//argentina/nat-geo-kids-ar.png" group-title="LAME | ARGENTINA VIP",ARG: NAT GEO
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4791
-#EXTINF:-1 tvg-id="" tvg-name="ARG: NICKELODEON" tvg-logo="https://docdog.top/logo/countries//argentina/nickelodeon-ar.png" group-title="LAME | ARGENTINA VIP",ARG: NICKELODEON
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4792
-#EXTINF:-1 tvg-id="" tvg-name="ARG: NICKELODEON JR" tvg-logo="https://docdog.top/logo/countries//argentina/nickelodeon-ar.png" group-title="LAME | ARGENTINA VIP",ARG: NICKELODEON JR
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4793
-#EXTINF:-1 tvg-id="" tvg-name="ARG: PAKA PAKA" tvg-logo="https://docdog.top/logo/countries//argentina/pakapaka-ar.png" group-title="LAME | ARGENTINA VIP",ARG: PAKA PAKA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4794
-#EXTINF:-1 tvg-id="" tvg-name="ARG: PARAMOUNT" tvg-logo="https://docdog.top/logo/countries//argentina/paramount-network-ar.png" group-title="LAME | ARGENTINA VIP",ARG: PARAMOUNT
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4795
-#EXTINF:-1 tvg-id="" tvg-name="ARG: PX SPORTS" tvg-logo="https://asiagrandiptv.us/logo/pxsports.png" group-title="LAME | ARGENTINA VIP",ARG: PX SPORTS
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4796
-#EXTINF:-1 tvg-id="" tvg-name="ARG: QUIERO MUSICA" tvg-logo="https://docdog.top/logo/countries//argentina/quiero-musica-en-mi-idioma-ar.png" group-title="LAME | ARGENTINA VIP",ARG: QUIERO MUSICA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4797
-#EXTINF:-1 tvg-id="" tvg-name="ARG: RAI" tvg-logo="https://docdog.top/logo/countries/argentina/rai.png" group-title="LAME | ARGENTINA VIP",ARG: RAI
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4798
-#EXTINF:-1 tvg-id="" tvg-name="ARG: RURAL" tvg-logo="https://docdog.top/logo/countries//argentina/canal-rural-ar.png" group-title="LAME | ARGENTINA VIP",ARG: RURAL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4799
-#EXTINF:-1 tvg-id="" tvg-name="ARG: SENADO" tvg-logo="https://docdog.top/logo/countries/argentina/SENADO.png" group-title="LAME | ARGENTINA VIP",ARG: SENADO
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4800
-#EXTINF:-1 tvg-id="" tvg-name="ARG: SONY" tvg-logo="https://docdog.top/logo/countries//argentina/sony-channel-ar.png" group-title="LAME | ARGENTINA VIP",ARG: SONY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4801
-#EXTINF:-1 tvg-id="" tvg-name="ARG: SPACE" tvg-logo="https://docdog.top/logo/countries//argentina/space-ar.png" group-title="LAME | ARGENTINA VIP",ARG: SPACE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4802
-#EXTINF:-1 tvg-id="" tvg-name="ARG: STUDIO UNIVERSAL" tvg-logo="https://docdog.top/logo/countries//argentina/studio-universal-ar.png" group-title="LAME | ARGENTINA VIP",ARG: STUDIO UNIVERSAL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4803
-#EXTINF:-1 tvg-id="" tvg-name="ARG: SYFY" tvg-logo="https://docdog.top/logo/countries//argentina/syfy-ar.png" group-title="LAME | ARGENTINA VIP",ARG: SYFY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4804
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TBS VERY FUNNY" tvg-logo="https://docdog.top/logo/countries//argentina/tbs-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TBS VERY FUNNY
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4805
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TCM" tvg-logo="https://docdog.top/logo/countries//argentina/tcm-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TCM
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4806
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TELEFE" tvg-logo="https://docdog.top/logo/countries//argentina/telefe-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TELEFE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4807
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TELEMAX" tvg-logo="https://docdog.top/logo/countries//argentina/telemax-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TELEMAX
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4808
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TELEMUNDO" tvg-logo="https://docdog.top/logo/countries//argentina/telemundo-international-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TELEMUNDO
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4809
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TELESUR" tvg-logo="https://docdog.top/logo/countries/argentina/telesur.png" group-title="LAME | ARGENTINA VIP",ARG: TELESUR
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4810
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TELEVISION PUBLICA" tvg-logo="https://docdog.top/logo/countries/argentina/televisionpublica.png" group-title="LAME | ARGENTINA VIP",ARG: TELEVISION PUBLICA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4811
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TN" tvg-logo="https://docdog.top/logo/countries//argentina/tn-todo-noticias-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TN
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4812
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TNT" tvg-logo="https://docdog.top/logo/countries//argentina/tnt-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TNT
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4813
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TNT SERIES" tvg-logo="https://docdog.top/logo/countries//argentina/tnt-series-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TNT SERIES
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4814
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TOONCAST" tvg-logo="https://docdog.top/logo/countries//argentina/tooncast-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TOONCAST
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4816
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TRUTV" tvg-logo="https://docdog.top/logo/countries//argentina/tru-tv-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TRUTV
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4817
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TV PUBLICA" tvg-logo="https://docdog.top/logo/countries/argentina/tvpublica.png" group-title="LAME | ARGENTINA VIP",ARG: TV PUBLICA
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4818
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TV5 MONDE" tvg-logo="https://docdog.top/logo/countries/argentina/TVMONDE.png" group-title="LAME | ARGENTINA VIP",ARG: TV5 MONDE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4819
-#EXTINF:-1 tvg-id="" tvg-name="ARG: TVE" tvg-logo="https://docdog.top/logo/countries/argentina/tveinternacional.png" group-title="LAME | ARGENTINA VIP",ARG: TVE
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4820
-#EXTINF:-1 tvg-id="" tvg-name="ARG: UNIVERSAL" tvg-logo="https://docdog.top/logo/countries//argentina/studio-universal-ar.png" group-title="LAME | ARGENTINA VIP",ARG: UNIVERSAL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4823
-#EXTINF:-1 tvg-id="" tvg-name="ARG: VH1" tvg-logo="https://docdog.top/logo/countries/argentina/vh1.png" group-title="LAME | ARGENTINA VIP",ARG: VH1
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4824
-#EXTINF:-1 tvg-id="" tvg-name="ARG: VOLVER" tvg-logo="https://docdog.top/logo/countries//argentina/volver-ar.png" group-title="LAME | ARGENTINA VIP",ARG: VOLVER
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4825
-#EXTINF:-1 tvg-id="" tvg-name="ARG: WARNER" tvg-logo="https://docdog.top/logo/countries//argentina/warner-channel-ar.png" group-title="LAME | ARGENTINA VIP",ARG: WARNER
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4826
-#EXTINF:-1 tvg-id="" tvg-name="ARG: STAR CHANNEL" tvg-logo="" group-title="LAME | ARGENTINA VIP",ARG: STAR CHANNEL
-http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/4827
-
+#EXTINF:-1 tvg-id="" tvg-name="XXX: BLUE HUSTLER" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: BLUE HUSTLER
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158502
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV ASIAN" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV ASIAN
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158510
+#EXTINF:-1 tvg-id="" tvg-name="XXX: HUSTLER HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: HUSTLER HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158501
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV BRUNETTE" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV BRUNETTE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158516
+#EXTINF:-1 tvg-id="" tvg-name="XXX: BABES TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: BABES TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158506
+#EXTINF:-1 tvg-id="" tvg-name="XXX: XY MAX" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: XY MAX
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158508
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DORCEL TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DORCEL TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158504
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV BIG ASS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV BIG ASS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158511
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV BLONDE" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV BLONDE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158514
+#EXTINF:-1 tvg-id="" tvg-name="XXX: VIVID RED HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: VIVID RED HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158503
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV BIG DICK" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV BIG DICK
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158512
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV BIG TITS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV BIG TITS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158513
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DORCEL XXX" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DORCEL XXX
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158505
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV BLOWJOB" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV BLOWJOB
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158515
+#EXTINF:-1 tvg-id="" tvg-name="XXX: RUSSIAN NIGHT" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: RUSSIAN NIGHT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158507
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV ANAL" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV ANAL
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158509
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV FETISH" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV FETISH
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158519
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV CUCKOLD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV CUCKOLD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158518
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV GANGBANG" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV GANGBANG
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158520
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV COMPILATION" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV COMPILATION
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158517
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV LIVE CAMS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV LIVE CAMS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158526
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV HARDCORE" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV HARDCORE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158522
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV GAY" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV GAY
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158521
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV WOMAN" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV WOMAN
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158534
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV PORNSTAR" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV PORNSTAR
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158528
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV LATINA" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV LATINA
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158524
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV LESBIAN" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV LESBIAN
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158525
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV POV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV POV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158529
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV INTERRACIAL" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV INTERRACIAL
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158523
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV ROUGH" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV ROUGH
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158530
+#EXTINF:-1 tvg-id="" tvg-name="XXX: TRUE AMATEURS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: TRUE AMATEURS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158539
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DAUGHTER SWAP" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DAUGHTER SWAP
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158538
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV MILF" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV MILF
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158527
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DDF NETWORK" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DDF NETWORK
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158537
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DAY WITH A PORNSTAR" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DAY WITH A PORNSTAR
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158536
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV RUSSIAN" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV RUSSIAN
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158531
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV THREESOME" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV THREESOME
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158533
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MCTV TEEN" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MCTV TEEN
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158532
+#EXTINF:-1 tvg-id="" tvg-name="XXX: EXTASY - LEO TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: EXTASY - LEO TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158535
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PUBLIC AGENT" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PUBLIC AGENT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158540
+#EXTINF:-1 tvg-id="" tvg-name="XXX: LITTLE CAPRICE" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: LITTLE CAPRICE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158544
+#EXTINF:-1 tvg-id="" tvg-name="XXX: FAKE TAXI" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: FAKE TAXI
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158543
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA XXX HD2" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA XXX HD2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158551
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MIA KHALIFA" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MIA KHALIFA
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158545
+#EXTINF:-1 tvg-id="" tvg-name="XXX: BANGBROS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: BANGBROS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158552
+#EXTINF:-1 tvg-id="" tvg-name="XXX: FAMILY HOOKUPS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: FAMILY HOOKUPS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158541
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA 2" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158546
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DORCEL" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DORCEL
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158556
+#EXTINF:-1 tvg-id="" tvg-name="XXX: EXXXOTICA TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: EXXXOTICA TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158559
+#EXTINF:-1 tvg-id="" tvg-name="XXX: BLUE HUSTLER" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: BLUE HUSTLER
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158554
+#EXTINF:-1 tvg-id="" tvg-name="XXX: EVIL ANGEL" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: EVIL ANGEL
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158558
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA XXX 4" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA XXX 4
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158549
+#EXTINF:-1 tvg-id="" tvg-name="XXX: BRAZZERS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: BRAZZERS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158555
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA XXX 3" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA XXX 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158548
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA XXX 6" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA XXX 6
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158550
+#EXTINF:-1 tvg-id="" tvg-name="XXX: BLACKED" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: BLACKED
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158553
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA XXX 2" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA XXX 2
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158547
+#EXTINF:-1 tvg-id="" tvg-name="XXX: FAMILY STROKES" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: FAMILY STROKES
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158542
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ERO X" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ERO X
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158557
+#EXTINF:-1 tvg-id="" tvg-name="XXX: FAKE AGENT" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: FAKE AGENT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158560
+#EXTINF:-1 tvg-id="" tvg-name="XXX: GAY ADULT TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: GAY ADULT TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158561
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MY PERVY FAMILY" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MY PERVY FAMILY
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158564
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PRIVE TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PRIVE TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158569
+#EXTINF:-1 tvg-id="" tvg-name="XXX: GAY MAX HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: GAY MAX HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158563
+#EXTINF:-1 tvg-id="" tvg-name="XXX: SECRET CIRCLE TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: SECRET CIRCLE TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158572
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PURETABOO" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PURETABOO
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158570
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PINK EROTIC 3" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PINK EROTIC 3
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158567
+#EXTINF:-1 tvg-id="" tvg-name="XXX: REDLIGHT" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: REDLIGHT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158571
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PASSIE XXX" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PASSIE XXX
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158566
+#EXTINF:-1 tvg-id="" tvg-name="XXX: NEO GAY 1" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: NEO GAY 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158565
+#EXTINF:-1 tvg-id="" tvg-name="XXX: FRENCH LOVER EUROPE" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: FRENCH LOVER EUROPE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158562
+#EXTINF:-1 tvg-id="" tvg-name="XXX: REDLIGHT HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: REDLIGHT HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158578
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PRIVATE" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PRIVATE
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158568
+#EXTINF:-1 tvg-id="" tvg-name="XXX: VIVIDRED XXX" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: VIVIDRED XXX
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158575
+#EXTINF:-1 tvg-id="" tvg-name="XXX: TABOO" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: TABOO
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158574
+#EXTINF:-1 tvg-id="" tvg-name="XXX: CUM 4K UHD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: CUM 4K UHD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158577
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PENTHOUSE QUICKIES" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PENTHOUSE QUICKIES
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158579
+#EXTINF:-1 tvg-id="" tvg-name="XXX: SEXTO SENSO" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: SEXTO SENSO
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158573
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PENTHOUSE GOLD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PENTHOUSE GOLD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158580
+#EXTINF:-1 tvg-id="" tvg-name="XXX: 21 SEXTURY" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: 21 SEXTURY
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158576
+#EXTINF:-1 tvg-id="" tvg-name="XXX: SUPER ONE HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: SUPER ONE HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158581
+#EXTINF:-1 tvg-id="" tvg-name="XXX: XY PLUS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: XY PLUS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158582
+#EXTINF:-1 tvg-id="" tvg-name="XXX: PENTHOUSE PASSION" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: PENTHOUSE PASSION
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158584
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  XY MIX" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  XY MIX
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158675
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  ALBA XXX HD1" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  ALBA XXX HD1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158679
+#EXTINF:-1 tvg-id="" tvg-name="XXX: SEXTREME" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: SEXTREME
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158585
+#EXTINF:-1 tvg-id="" tvg-name="XXX: DUSK" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: DUSK
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158587
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  ROUGE TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  ROUGE TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158676
+#EXTINF:-1 tvg-id="" tvg-name="XXX: XXL" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: XXL
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158586
+#EXTINF:-1 tvg-id="" tvg-name="XXX: MIAMI TV JENNY LIVE [NOT 24/7]" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: MIAMI TV JENNY LIVE [NOT 24/7]
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158588
+#EXTINF:-1 tvg-id="" tvg-name="XXX:   BEATE UHSE.TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:   BEATE UHSE.TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158677
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  PLAYBOY" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  PLAYBOY
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158684
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  PINK O TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  PINK O TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158683
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  ERO XXX HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  ERO XXX HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158674
+#EXTINF:-1 tvg-id="" tvg-name="XXX: ALBA XXX 5" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX: ALBA XXX 5
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158583
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  O LA LA" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  O LA LA
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158681
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  HOT FHD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  HOT FHD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158680
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  SEXY HOT" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  SEXY HOT
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158685
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  ALBA XXX 1" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  ALBA XXX 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158678
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  PINK EROTIC 1" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  PINK EROTIC 1
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158682
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  VENUS" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  VENUS
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158686
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  XY MAX HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  XY MAX HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158687
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  TINY 4K UHD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  TINY 4K UHD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158691
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  CENTO X CENTO TV" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  CENTO X CENTO TV
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158690
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  XY MIX HD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  XY MIX HD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158688
+#EXTINF:-1 tvg-id="" tvg-name="XXX:  MEIDEN VAN HOLLAND HARD" tvg-logo="https://docdog.top/logo/countries/xxx/adult.png" group-title="XXX | VIP 18+",XXX:  MEIDEN VAN HOLLAND HARD
+http://31.43.191.125:8080/VIP018521739887481342/35c9096471e6/158689
