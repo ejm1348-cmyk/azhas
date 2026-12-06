@@ -1,96 +1,35 @@
 #EXTM3U
-
-#EXTINF:-1 tvg-id="" tvg-name="AR | ESPN 3" tvg-logo="https://i.ytimg.com/vi/DOOr0RuuYN8/hqdefault.jpg" group-title="Argentina",AR | ESPN 3
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/292587
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/148828
-#EXTINF:-1 tvg-id="" tvg-name="USA | TNT Sports" tvg-logo="https://i.postimg.cc/4yMbnpcF/tntsports.jpg" group-title="Deportes",USA | TNT Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/368497
-#EXTINF:-1 tvg-id="tycsports.us" tvg-name="USA | TyC Sports" tvg-logo="http://sunset-app.com/picons/Deportes/tycsports.jpg" group-title="Deportes",USA | TyC Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/162289
-#EXTINF:-1 tvg-id="realm.movistarplus.es" tvg-name="ES: REAL MADRID TV" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Real_Madrid_TV.png" group-title="ES | DEPORTES VIP",ES: REAL MADRID TV
-http://31.43.191.125:8080/restream/restream/724
-
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://cdn.mitvstatic.com/channels/ar_espn-2_m.png" group-title="Argentina",ESPN 2
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576642
-#EXTINF:-1 tvg-id="" tvg-name="AR | DSports +" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DSports.png/500px-DSports.png" group-title="Argentina",AR | DSports +
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576643
-#EXTINF:-1 tvg-id="" tvg-name="AR | DSports 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DSports.png/500px-DSports.png" group-title="Argentina",AR | DSports 2
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576645
-#EXTINF:-1 tvg-id="" tvg-name="AR | DSports 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DSports.png/500px-DSports.png" group-title="Argentina",AR | DSports 1
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576644
-#EXTINF:-1 tvg-id="" tvg-name="AR | TNT Sports Premium" tvg-logo="" group-title="Argentina",AR | TNT Sports Premium
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576646
-
-#EXTINF:-1 tvg-id="" tvg-name="DTV Fight" tvg-logo="https://seeklogo.com/images/D/directv-sports-logo-6F86DBD521-seeklogo.com.png" group-title="Directv Sports",DTV Fight
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/344748
-#EXTINF:-1 tvg-id="afizzionados.mx" tvg-name="MX | Adrenalina TV" tvg-logo="http://sunset-app.com/picons/Deportes/adrenalinatv.jpg" group-title="Deportes",MX | Adrenalina TV
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/31126
-#EXTINF:-1 tvg-id="" tvg-name="CR | Tigo Sports" tvg-logo="http://sunset-app.com/picons/Deportes/tigosports.jpg" group-title="Deportes",CR | Tigo Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/181978
-#EXTINF:-1 tvg-id="" tvg-name="Epn Dptes" tvg-logo="http://sunset-app.com/picons/Deportes/espndeportes.jpg" group-title="Deportes",Epn Dptes
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/498347
-#EXTINF:-1 tvg-id="" tvg-name="MX | Aym Sports 2" tvg-logo="https://i.ibb.co/gLMsfjYD/aym2.jpg" group-title="Deportes",MX | Aym Sports 2
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/570177
-#EXTINF:-1 tvg-id="aymsports.mx" tvg-name="MX | Aym Sports" tvg-logo="http://sunset-app.com/picons/Deportes/aymsports.jpg" group-title="Deportes",MX | Aym Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/31143
-#EXTINF:-1 tvg-id="" tvg-name="MX | Aym Sports 6" tvg-logo="https://i.ibb.co/XH5Gt5Q/aym6.jpg" group-title="Deportes",MX | Aym Sports 6
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/570181
-#EXTINF:-1 tvg-id="" tvg-name="MX | Aym Sports 4" tvg-logo="https://i.ibb.co/cX6GPGm6/aym4.jpg" group-title="Deportes",MX | Aym Sports 4
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/570179
-#EXTINF:-1 tvg-id="" tvg-name="MX | Azteca Deportes Network " tvg-logo="http://sunset-app.com/picons/Deportes/aztecadeportes.jpg" group-title="Deportes",MX | Azteca Deportes Network
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/323111
-#EXTINF:-1 tvg-id="" tvg-name="MX | Claro Sports" tvg-logo="http://sunset-app.com/picons/Deportes/clarosports.jpg" group-title="Deportes",MX | Claro Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/31317
-#EXTINF:-1 tvg-id="" tvg-name="MX | Aym Sports 5" tvg-logo="https://i.ibb.co/dRXbz8M/aym5.jpg" group-title="Deportes",MX | Aym Sports 5
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/570180
-#EXTINF:-1 tvg-id="espn.mx" tvg-name="MX | ESPN" tvg-logo="http://sunset-app.com/picons/Deportes/espn.jpg" group-title="Deportes",MX | ESPN
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/37182
-#EXTINF:-1 tvg-id="espn2.mx" tvg-name="MX | ESPN 2" tvg-logo="https://i.postimg.cc/YS7FpdmD/espn2.jpg" group-title="Deportes",MX | ESPN 2
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/33740
-#EXTINF:-1 tvg-id="espn3.mx" tvg-name="MX | ESPN 3" tvg-logo="https://i.postimg.cc/QxR5z8N3/espn3.jpg" group-title="Deportes",MX | ESPN 3
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/33789
-#EXTINF:-1 tvg-id="espnplushd.mx" tvg-name="MX | ESPN 4" tvg-logo="http://sunset-app.com/picons/Deportes/espn4.jpg" group-title="Deportes",MX | ESPN 4
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/33507
-#EXTINF:-1 tvg-id="" tvg-name="MX | Fox One" tvg-logo="http://sunset-app.com/picons/Deportes/FOX.jpg" group-title="Deportes",MX | Fox One
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/523654
-#EXTINF:-1 tvg-id="" tvg-name="MX | Fox One Plus" tvg-logo="http://sunset-app.com/picons/Deportes/foxoneplus.png" group-title="Deportes",MX | Fox One Plus
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/561497
-#EXTINF:-1 tvg-id="foxsports.mx" tvg-name="MX | Fox Sports" tvg-logo="https://i.postimg.cc/66zxzq08/foxsports.jpg" group-title="Deportes",MX | Fox Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/34063
-#EXTINF:-1 tvg-id="foxsports2.mx" tvg-name="MX | Fox Sports 2" tvg-logo="https://i.postimg.cc/vHBFKyq3/foxsports2.jpg" group-title="Deportes",MX | Fox Sports 2
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/34064
-#EXTINF:-1 tvg-id="foxsports3.mx" tvg-name="MX | Fox Sports 3" tvg-logo="https://i.postimg.cc/28KRRtgm/foxsports3.jpg" group-title="Deportes",MX | Fox Sports 3
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/34100
-#EXTINF:-1 tvg-id="" tvg-name="MX | FUTV " tvg-logo="http://sunset-app.com/picons/futv.jpg" group-title="Deportes",MX | FUTV
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/181977
-#EXTINF:-1 tvg-id="" tvg-name="Mx | Fuel Tv" tvg-logo="https://drivestudio.com/wp-content/uploads/2014/10/FUEL_03_logo_rollover.png" group-title="Deportes",Mx | Fuel Tv
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/436022
-#EXTINF:-1 tvg-id="" tvg-name="MX | Hi Sports" tvg-logo="http://sunset-app.com/picons/Deportes/hisports.jpg" group-title="Deportes",MX | Hi Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/409369
-#EXTINF:-1 tvg-id="nbatv.us" tvg-name="MX | NBA" tvg-logo="http://sunset-app.com/picons/Deportes/nbatv.jpg" group-title="Deportes",MX | NBA
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/223876
-#EXTINF:-1 tvg-id="" tvg-name="Mx | ITV Deportes" tvg-logo="http://sunset-app.com/picons/Deportes/itvdeportes.jpg" group-title="Deportes",Mx | ITV Deportes
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/446278
-#EXTINF:-1 tvg-id="" tvg-name="MX | PX Sports" tvg-logo="http://sunset-app.com/picons/Deportes/pxsports.jpg" group-title="Deportes",MX | PX Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/228600
-#EXTINF:-1 tvg-id="" tvg-name="Mx | Titan TV" tvg-logo="http://sunset-app.com/picons/Deportes/titan.jpg" group-title="Deportes",Mx | Titan TV
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/446277
-#EXTINF:-1 tvg-id="" tvg-name="MX | LAS" tvg-logo="http://sunset-app.com/picons/Deportes/LAS.jpg" group-title="Deportes",MX | LAS
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/280674
-#EXTINF:-1 tvg-id="tdn.mx" tvg-name="MX | TUDN" tvg-logo="http://sunset-app.com/picons/Deportes/tdn.jpg" group-title="Deportes",MX | TUDN
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/31129
-#EXTINF:-1 tvg-id="tvcdeportes.mx" tvg-name="MX | TVC Deportes" tvg-logo="http://sunset-app.com/picons/Deportes/tvcdeportes.jpg" group-title="Deportes",MX | TVC Deportes
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/32483
-#EXTINF:-1 tvg-id="" tvg-name="MX | Zona TUDN" tvg-logo="http://sunset-app.com/picons/Deportes/zonatudn.jpg" group-title="Deportes",MX | Zona TUDN
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/222791
-#EXTINF:-1 tvg-id="" tvg-name="MX | Aym Sports 3" tvg-logo="https://i.ibb.co/nNYX34DL/aym3.jpg" group-title="Deportes",MX | Aym Sports 3
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/570178
-#EXTINF:-1 tvg-id="" tvg-name="PY | Tigo Sports" tvg-logo="http://sunset-app.com/picons/Deportes/tigosports.jpg" group-title="Deportes",PY | Tigo Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/68415
-#EXTINF:-1 tvg-id="" tvg-name="USA | F1 DAZN Esp" tvg-logo="http://sunset-app.com/picons/Deportes/daznF1.jpg" group-title="Deportes",USA | F1 DAZN Esp
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/260357
-#EXTINF:-1 tvg-id="foxdeportes.us" tvg-name="USA | Fox Deportes" tvg-logo="https://i.postimg.cc/7ZYpHDY4/foxdeportes.jpg" group-title="Deportes",USA | Fox Deportes
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/148823
-#EXTINF:-1 tvg-id="" tvg-name="USA | Golf Channel Esp" tvg-logo="http://sunset-app.com/picons/sports/golfchann.jpg" group-title="Deportes",USA | Golf Channel Esp
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/255701
-#EXTINF:-1 tvg-id="tdn.mx" tvg-name="USA | TDN" tvg-logo="http://sunset-app.com/picons/Deportes/tudn.jpg" group-title="Deportes",USA | TDN
+#EXTINF:-1 tvg-id="" tvg-name="ARG: DEPORTV FHD" tvg-logo="https://docdog.top/logo/countries/argentina/DEPORTVF.png" group-title="LAME | ARGENTINA VIP",ARG: DEPORTV FHD
+http://31.43.191.125:8080/restream/restream/4747
+#EXTINF:-1 tvg-id="" tvg-name="ARG: DIRECTV SPORTS" tvg-logo="https://docdog.top/logo/countries/argentina/directvsports.png" group-title="LAME | ARGENTINA VIP",ARG: DIRECTV SPORTS
+http://31.43.191.125:8080/restream/restream/4748
+#EXTINF:-1 tvg-id="" tvg-name="ARG: DIRECTV SPORTS +" tvg-logo="https://docdog.top/logo/countries/argentina/DIRECTVSPORTS+.png" group-title="LAME | ARGENTINA VIP",ARG: DIRECTV SPORTS +
+http://31.43.191.125:8080/restream/restream/4749
+#EXTINF:-1 tvg-id="" tvg-name="ARG: DIRECTV SPORTS 2" tvg-logo="https://docdog.top/logo/countries/argentina/directvsports2.png" group-title="LAME | ARGENTINA VIP",ARG: DIRECTV SPORTS 2
+http://31.43.191.125:8080/restream/restream/4750
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN
+http://31.43.191.125:8080/restream/restream/4757
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN 2" tvg-logo="https://docdog.top/logo/countries//argentina/espn-2-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN 2
+http://31.43.191.125:8080/restream/restream/4758
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN 3" tvg-logo="https://docdog.top/logo/countries//argentina/espn-3-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN 3
+http://31.43.191.125:8080/restream/restream/4759
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN+" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="LAME | ARGENTINA VIP",ARG: ESPN+
+http://31.43.191.125:8080/restream/restream/4760
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 1" tvg-logo="https://asiagrandiptv.us/logo/foxsports.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS 1
+http://31.43.191.125:8080/restream/restream/4764
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 2" tvg-logo="https://asiagrandiptv.us/logo/foxsport2.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS 2
+http://31.43.191.125:8080/restream/restream/4765
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 3" tvg-logo="https://docdog.top/logo/countries//argentina/fox-sports-3-ar.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS 3
+http://31.43.191.125:8080/restream/restream/4766
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS PREMIUM" tvg-logo="https://docdog.top/logo/countries//argentina/fox-sports-premium-ar.png" group-title="LAME | ARGENTINA VIP",ARG: FOX SPORTS PREMIUM
+http://31.43.191.125:8080/restream/restream/4767
+#EXTINF:-1 tvg-id="" tvg-name="ARG: PX SPORTS" tvg-logo="https://asiagrandiptv.us/logo/pxsports.png" group-title="LAME | ARGENTINA VIP",ARG: PX SPORTS
+http://31.43.191.125:8080/restream/restream/4796
+#EXTINF:-1 tvg-id="" tvg-name="ARG: TNT SPORTS" tvg-logo="https://docdog.top/logo/countries//argentina/tnt-sports-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TNT SPORTS
+http://31.43.191.125:8080/restream/restream/4815
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Tyc sports Internacional" tvg-logo="https://docdog.top/logo/countries//argentina/tyc-sports-ar.png" group-title="LAME | ARGENTINA VIP",ARG: Tyc sports Internacional
+http://31.43.191.125:8080/restream/restream/4821
+#EXTINF:-1 tvg-id="" tvg-name="ARG: TYC SPORTS" tvg-logo="https://docdog.top/logo/countries//argentina/tyc-sports-ar.png" group-title="LAME | ARGENTINA VIP",ARG: TYC SPORTS
+http://31.43.191.125:8080/restream/restream/4822
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN PREMIUM" tvg-logo="" group-title="LAME | ARGENTINA VIP",ARG: ESPN PREMIUM
+http://31.43.191.125:8080/restream/restream/4828
