@@ -1,16 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="AR | Telefe" tvg-logo="https://i.postimg.cc/Bbhz71MG/telefe.jpg" group-title="Argentina",AR | Telefe
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/181625
-#EXTINF:-1 tvg-id="" tvg-name="AR | Canal 26" tvg-logo="https://i.postimg.cc/xjM6543q/canal26.jpg" group-title="Argentina",AR | Canal 26
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/67523
-#EXTINF:-1 tvg-id="" tvg-name="AR | A24" tvg-logo="http://sunset-app.com/picons/sudamerica/a24.jpg" group-title="Argentina",AR | A24
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/67525
-#EXTINF:-1 tvg-id="" tvg-name="AR | America Tv" tvg-logo="https://cdn.mitvstatic.com/channels/ar_america-2-capital_m.png" group-title="Argentina",AR | America Tv
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/210627
+
 #EXTINF:-1 tvg-id="" tvg-name="AR | ESPN 3" tvg-logo="https://i.ytimg.com/vi/DOOr0RuuYN8/hqdefault.jpg" group-title="Argentina",AR | ESPN 3
 http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/292587
-#EXTINF:-1 tvg-id="" tvg-name="ARG | El Trece" tvg-logo="https://media.cdn.eldestapeweb.com/eldestape/122021/1639068588354/El-Trece.jpg?&cw=600&ch=365" group-title="Argentina",ARG | El Trece
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/316825
+http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/148828
+#EXTINF:-1 tvg-id="" tvg-name="USA | TNT Sports" tvg-logo="https://i.postimg.cc/4yMbnpcF/tntsports.jpg" group-title="Deportes",USA | TNT Sports
+http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/368497
+#EXTINF:-1 tvg-id="tycsports.us" tvg-name="USA | TyC Sports" tvg-logo="http://sunset-app.com/picons/Deportes/tycsports.jpg" group-title="Deportes",USA | TyC Sports
+http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/162289
+
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://cdn.mitvstatic.com/channels/ar_espn-2_m.png" group-title="Argentina",ESPN 2
 http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576642
 #EXTINF:-1 tvg-id="" tvg-name="AR | DSports +" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DSports.png/500px-DSports.png" group-title="Argentina",AR | DSports +
@@ -21,12 +18,7 @@ http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576645
 http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576644
 #EXTINF:-1 tvg-id="" tvg-name="AR | TNT Sports Premium" tvg-logo="" group-title="Argentina",AR | TNT Sports Premium
 http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576646
-#EXTINF:-1 tvg-id="" tvg-name="AR | C5N" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/C5NLOGO2017.png" group-title="Argentina",AR | C5N
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576647
-#EXTINF:-1 tvg-id="" tvg-name="AR | El Nueve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Canal_9_2015.png" group-title="Argentina",AR | El Nueve
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576648
-#EXTINF:-1 tvg-id="" tvg-name="AR | Ciudad Magazine" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ciudad_magazine_logo.png/500px-Ciudad_magazine_logo.png" group-title="Argentina",AR | Ciudad Magazine
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/576649
+
 #EXTINF:-1 tvg-id="" tvg-name="DTV Fight" tvg-logo="https://seeklogo.com/images/D/directv-sports-logo-6F86DBD521-seeklogo.com.png" group-title="Directv Sports",DTV Fight
 http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/344748
 #EXTINF:-1 tvg-id="afizzionados.mx" tvg-name="MX | Adrenalina TV" tvg-logo="http://sunset-app.com/picons/Deportes/adrenalinatv.jpg" group-title="Deportes",MX | Adrenalina TV
@@ -100,8 +92,3 @@ http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/148823
 #EXTINF:-1 tvg-id="" tvg-name="USA | Golf Channel Esp" tvg-logo="http://sunset-app.com/picons/sports/golfchann.jpg" group-title="Deportes",USA | Golf Channel Esp
 http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/255701
 #EXTINF:-1 tvg-id="tdn.mx" tvg-name="USA | TDN" tvg-logo="http://sunset-app.com/picons/Deportes/tudn.jpg" group-title="Deportes",USA | TDN
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/148828
-#EXTINF:-1 tvg-id="" tvg-name="USA | TNT Sports" tvg-logo="https://i.postimg.cc/4yMbnpcF/tntsports.jpg" group-title="Deportes",USA | TNT Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/368497
-#EXTINF:-1 tvg-id="tycsports.us" tvg-name="USA | TyC Sports" tvg-logo="http://sunset-app.com/picons/Deportes/tycsports.jpg" group-title="Deportes",USA | TyC Sports
-http://play.pelusa.online:8080/MagalyP10/AWaSty2pztmx/162289
