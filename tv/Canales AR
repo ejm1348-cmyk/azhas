@@ -1,1 +1,32 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="directtvsportscheddule.ar" tvg-name="LATIN-ARG| DIRECT TV SPORTS" tvg-logo="https://lo1.in/arg/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| DIRECT TV SPORTS
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410777
+#EXTINF:-1 tvg-id="espn.ar" tvg-name="LATIN-ARG| ESPN" tvg-logo="https://lo1.in/mex/esp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| ESPN
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410775
+#EXTINF:-1 tvg-id="espn2.ar" tvg-name="LATIN-ARG| ESPN 2" tvg-logo="https://lo1.in/mex/esp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| ESPN 2
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410776
+#EXTINF:-1 tvg-id="cnctv3.tt" tvg-name="LATIN-ARG| TYC SPORTS HD" tvg-logo="https://lo1.in/arg/tycsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| TYC SPORTS HD
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410762
+#EXTINF:-1 tvg-id="canal13.cl" tvg-name="LATIN-ARG| TNT SPORTS HD" tvg-logo="https://lo1.in/arg/tntsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| TNT SPORTS HD
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410779
+#EXTINF:-1 tvg-id="caracol.co" tvg-name="LATIN-ARG| DIRECT TV SPORTS 2" tvg-logo="https://lo1.in/arg/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| DIRECT TV SPORTS 2
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410786
+#EXTINF:-1 tvg-id="rcn.co" tvg-name="LATIN-ARG| DIRECT TV SPORTS PLUS" tvg-logo="https://lo1.in/arg/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| DIRECT TV SPORTS PLUS
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410787
+#EXTINF:-1 tvg-id="americatelevision.pe" tvg-name="LATIN-ARG| FOX SPORT 3" tvg-logo="https://lo1.in/mex/fxsp1.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| FOX SPORT 3
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410783
+#EXTINF:-1 tvg-id="frecuencialatina.pe" tvg-name="LATIN-ARG| FOX SPORT 2" tvg-logo="https://lo1.in/mex/fxsp1.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| FOX SPORT 2
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410784
+#EXTINF:-1 tvg-id="movistarplus.pe" tvg-name="LATIN-ARG| FOX SPORT" tvg-logo="https://lo1.in/mex/fxsp1.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| FOX SPORT
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/1410785
+#EXTINF:-1 tvg-id="tycsports.ar" tvg-name="ARG| TYC SPORTS HD" tvg-logo="https://lo1.in/arg/tycsp.png" group-title="AM | ARGENTINA ",ARG| TYC SPORTS HD
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/30365
+#EXTINF:-1 tvg-id="" tvg-name="ARG| TYC" tvg-logo="https://lo1.in/arg/tycsp.png" group-title="AM | ARGENTINA ",ARG| TYC
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/4884
+#EXTINF:-1 tvg-id="" tvg-name="ARG| DIRECT TV SPORTS" tvg-logo="https://lo1.in/arg/flg.png" group-title="AM | ARGENTINA ",ARG| DIRECT TV SPORTS
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/4885
+#EXTINF:-1 tvg-id="" tvg-name="ARG| DIRECT TV SPORTS 2" tvg-logo="https://lo1.in/arg/flg.png" group-title="AM | ARGENTINA ",ARG| DIRECT TV SPORTS 2
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/4886
+#EXTINF:-1 tvg-id="" tvg-name="ARG| DIRECT TV SPORTS PLUS" tvg-logo="https://lo1.in/arg/flg.png" group-title="AM | ARGENTINA ",ARG| DIRECT TV SPORTS PLUS
+http://qcapsigd.megaprimetv.xyz:80/HVTGW39V/T5QAWU8K/4887
+
